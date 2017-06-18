@@ -26,15 +26,15 @@ Packages are identified by name. A package name needs to be unique in the packag
 a prefixed name like "www.mydomain.org/nameofpackage" to create a non-ambiguous name. The choice of the
 prefix is entirely up to you. You can use a domain name that is owned by yourself for example.
 
-Packages also come with versioning information, so KLayout can check for updates and install them 
+Packages also come with version information, so KLayout can check for updates and install them 
 if required. KLayout will assume strict upward compatibility. This specifically applies to packages
 that other packages are depending on (such as code libraries). If you need to change them in a non-backward
 compatible way, you'd need to provide a new package with a different name.
 
-Packages come with some metadata such as authoring information, an optional icon and screenshot image, 
+Packages come with some meta data such as authoring information, an optional icon and screen shot image, 
 license information and more. The more information you provide, the more useful a package will become.
 
-The key component for the package repository is the "Salt.Mine" package repository service (sami.klayout.org). 
+The key component for the package repository is the "Salt.Mine" package repository service (`sami.klayout.org`). 
 It is a web service that maintains a package list. It does not host the packages, but
 stores links to the actual hosting site. In order to author a package, you need to upload the package
 to one of the supported host sites and register your package on the Salt.Mine page. Registration is a
@@ -49,16 +49,16 @@ or a release tag.
 # The DNA #
 
 Technically, packages are folders stored below the "salt" folder within KLayout's home path. Prefixed
-packages are kept in subfolders named after the prefix. Each package directory contains a description
+packages are kept in sub-folders named after the prefix. Each package directory contains a description
 file called "grain.xml" and the files that make up the package. For Ruby macros, for example, the package
-folder will contain a "macros" subfolder. Basically, packages do not require to be of a specific kind - 
+folder will contain a "macros" sub-folder. Basically, packages do not require to be of a specific kind - 
 they can provide technology information, DRC scripts and macros in the same package. In this example, 
-the will be a "tech", "drc" and "macros" subfolder with the corresponding files. KLayout will scan the 
+the will be a "tech", "drc" and "macros" sub-folder with the corresponding files. KLayout will scan the 
 package folders for useful files and load them automatically.
 
 Packages are published on the Salt.Mine server. This is a web service that delivers a complete list of 
 packages plus a little meta data such as current version, the icon and a brief description. KLayout will 
-download this list from "http://sami.klayout.org/repository.xml" by default. You can set KLAYOUT_SALT_MINE environment variable to a different URL
+download this list from "http://sami.klayout.org/repository.xml" by default. You can set the `KLAYOUT_SALT_MINE` environment variable to a different URL
 which makes KLayout use another repository service, i.e. one inside your own organisation.
 This service can be any HTTP server that delivers a package list in the same format than the Salt.Mine
 package service.
@@ -91,7 +91,7 @@ This is the recipe:
 1. In GitHub create a new repository.
 
 1. Connect the salt package to the GIT repo.
-   Example: for package mypackage and GitHub repository myself/mypackage use these commands in the shell:
+   Example: for package `mypackage` and GitHub repository `myself/mypackage` use these commands in the shell:
 
    * `cd ~/.klayout/salt/mypackage`
    * `git init .`
@@ -100,7 +100,7 @@ This is the recipe:
    * Add and commit your files with: 
      * `git add *`
      * `git commit`
-   * `git push origin master
+   * `git push origin master`
 
 1. Register the new package at Salt.Mine (http://sami.klayout.org/register). Salt.Mine is
    a link service that provides a list of packages. It does not hold the actual package
@@ -117,7 +117,7 @@ This is the recipe:
 
    You also need to supply a mail address that will be used to manage the package in Salt.Mine.
    Please use a "real", sustaining mail account (no single-use accounts). The mail address will be 
-   used whenever you need to remove or update a package. Please check the mail address before you submit 
+   used when you need to remove or update a package. Please check the mail address before you submit 
    the registration.
 
    Use "view package repository" to check the link.
@@ -128,17 +128,18 @@ This is the recipe:
 1. On updates:
   
    * Make sure you increment the version to notify users of your changes. Changes without 
-     and version update may not become visible as updates.
+     a version update may not become visible as updates.
    * Commit your changes to GitHub's master
-   * Allow for one hour max. to let Salt.Mine synchronize itself with your master.
+   * Allow for one hour maximum to let Salt.Mine synchronize itself with your master.
 
 ## Tagged releases ##
 
-If you plan to create bigger packages you should consider deploying your packages using GitHub's
+If you plan to create bigger packages or you want community contributions, you should 
+consider deploying your packages using GitHub's
 release feature. Technically, a GitHub release is a tag. You can register this tag
 in Salt.Mine to refer to a specific release. This recipe is valid as well if you use release branches.
 
-Every new release requires you to reregister the package manually with the new URL.
+Every new release requires you to re-register the package manually with the new URL.
 
 The recipe is basically the same than for the "master is released" approach. But
 
@@ -147,8 +148,8 @@ The recipe is basically the same than for the "master is released" approach. But
 
 1. After pushing your changes to master, do a release with GitHub's release feature. Create a new 
    release with a new version. Technically this will produce a new tag on GitHub with the URL suffix 
-   "tags/x" for version "x" (i.e. "tags/1.0" for version 1.0). It is recommended to follow the 
-   semantic versioning scheme suggested by GitHub.
+   "tags/x" for version "x" (i.e. "tags/1.0" for version "1.0"). It is recommended to follow the 
+   semantic version scheme suggested by GitHub.
 
 1. After the tag has been created, go to the Salt Mine package registration page 
    (http://sami.klayout.org/register) and enter the new package URL. As the URL use
@@ -165,7 +166,7 @@ The recipe is basically the same than for the "master is released" approach. But
 
 ## Automatic updates ##
 
-The Salt.Mine service will check the packages regularily (once a day) and update the attributes
+The Salt.Mine service will check the packages regularly (once a day) and update the attributes
 of the packages if required. Packages that are no longer available will disappear from the list
 and will be deleted when they are unavailable for more than 3 days. 
 
@@ -173,11 +174,11 @@ and will be deleted when they are unavailable for more than 3 days.
 
 You may want to contribute code to a package hosted on GitHub or any other Git server. In this
 case, don't install the package, but clone the repository into KLayout's "salt" folder. This 
-folder is found in KLayout's home folder. On Linux that folder is found in "~/.klayout/salt", on 
-Windows the path is usually "C:\Users\yourself\KLayout\salt". 
+folder is found in KLayout's home folder. On Linux that folder is found in `~/.klayout/salt`, on 
+Windows the path is usually `C:\Users\yourself\KLayout\salt`. 
 
-You can also use any other place too - for example "~/klayout-dev/salt" - and add this location (without the
-"salt") to $KLAYOUT_PATH:
+You can also use any other place too - for example `~/klayout-dev/salt` - and add this location (without the
+"salt") to the `KLAYOUT_PATH` environment variable. On Linux:
 
     export KLAYOUT_PATH ~/klayout-dev
 
