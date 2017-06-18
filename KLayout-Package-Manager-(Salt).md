@@ -90,17 +90,17 @@ This is the recipe:
 
 1. In GitHub create a new repository.
 
-1. Connect the salt package to the GIT repo
-    (for package mypackage and GitHub repository myself/mypackage
+1. Connect the salt package to the GIT repo.
+   Example: for package mypackage and GitHub repository myself/mypackage use these commands in the shell:
 
-   * $ cd ~/.klayout/salt/mypackage
-   * $ git init .
-   * $ git remote add origin https://github.com/myself/mypackage.git
-   * $ git pull origin master
+   * `cd ~/.klayout/salt/mypackage`
+   * `git init .`
+   * `git remote add origin https://github.com/myself/mypackage.git`
+   * `git pull origin master`
    * Add and commit your files with: 
-       $ git add * 
-       $ git commit
-   * $ git push origin master
+     * `git add *`
+     * `git commit`
+   * `git push origin master
 
 1. Register the new package at Salt.Mine (http://sami.klayout.org/register). Salt.Mine is
    a link service that provides a list of packages. It does not hold the actual package
@@ -111,12 +111,12 @@ This is the recipe:
    To register a GitHub repository for download, enter the GitHub URL on the registration page
    Use the subversion compatible repository paths. In this example the path is:
      
-     https://github.com/myself/mypackage.git/trunk
+    https://github.com/myself/mypackage.git/trunk
 
-   ("trunk" means "master" in SVN terms).
+   ("trunk" means "master" in SVN terminology).
 
    You also need to supply a mail address that will be used to manage the package in Salt.Mine.
-   Please use a "real", substaining mail account (no single-use accounts). The mail address will be 
+   Please use a "real", sustaining mail account (no single-use accounts). The mail address will be 
    used whenever you need to remove or update a package. Please check the mail address before you submit 
    the registration.
 
