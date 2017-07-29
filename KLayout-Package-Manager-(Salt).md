@@ -7,7 +7,7 @@
 Why "Salt"? Because without salt, food is often a little tasteless. By adding salt, you make things
 interesting.
 
-So "Salt" is KLayout's package manager which allows you to select and install packages from a global
+So "Salt" is KLayout's package manager which allows selecting and installing packages from a global
 repository. Packages make KLayout more tasty. Packages (the "grains") may cover a variety of features:
 
  * Ruby or Python macros
