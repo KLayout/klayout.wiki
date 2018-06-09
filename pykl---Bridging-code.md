@@ -39,7 +39,7 @@ The code for the sample bridge is provided in the source tree [bridge_sample.cc]
 
 The bridge module skeleton is the one every Python module uses. To simplify the handling of Python object references, the 'pya::PythonRef' smart pointers are used:
 
-```
+```C++
 #include <Python.h>
 
 #include "pyaRefs.h"
