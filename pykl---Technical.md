@@ -21,3 +21,18 @@ The Qt binding is based on the GSI framework and supplies class descriptors for 
 * **Interoperability**: To allow interfacing KLayout's objects with other Python extensions, implementation of functionality on C/C++ level is required. For example, the transfer of Polygon data into a different object is far more efficient if specialized C code supplies. For these "bridge" applications, methods that translate a Python object to a KLayout object and vice versa are required.
 * **PyQt interoperability**: As KLayout supplies it's own Qt binding, interoperability between PyQt and KLayout's is not given per se.
 * **API fitness**: specifically the UI classes are not designed as standalone components currently. Some API enhancements are required.
+
+## Module structure
+
+The KLayout master module is "pykl". The KLayout core itself comes in three modules
+
+* **tl**: the basic toolbox (boxed types, introspection, utilities, expression parser ...)
+* **db**: the core algorithms of KLayout (geometrical primitives, layout, cells, regions ...)
+* **lay**: the application objects (user interface objects ...)
+
+With Qt bindings enabled, some Qt modules add to this:
+
+* **QtCore**: classes from QtCore
+* **QtGui**: classes from QtGui
+* etc. ...
+
