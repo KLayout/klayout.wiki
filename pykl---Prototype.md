@@ -76,7 +76,7 @@ w = None
 The core classes (tl, db) are well supported currently. Some open topics are not addressed yet:
 
 * Consolidation of the API (specifically assigning the right modules, separating the `lay` modules functionality into UI aspects and geometry algorithms).
-* Introduction of a component API for the user interface components (instantiation, configuration, etc.)
+* Introduction of enhanced interfaces for the user interface components (instantiation, configuration, etc.)
 * Automated generation and on-demand extraction of the Qt API for rich Qt version support of the Qt binding API
 * Documentation extraction of the Qt binding API
 
