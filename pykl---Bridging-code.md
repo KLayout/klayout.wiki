@@ -4,7 +4,7 @@ Imagine you have a third-party library that accepts polygons, but not KLayout ob
 
 The Python solution was to iterate over the KLayout polygon and produce the array:
 
-```
+```Python
 import pykl.db
 
 some_polygon = pykl.db.DSimplePolygon(pykl.db.DBox(0, 0, 100, 200))
@@ -23,7 +23,7 @@ The solution is a specialized C module that performs this translation. I'd like 
 
 With such a bridge, the code looks this way:
 
-```
+```Python
 import pykl.tl
 import pykl.db
 import bridge_sample as bs
@@ -141,7 +141,7 @@ PyInit_bridge_sample ()
 
 The custom headers to use are:
 
-```
+```C++
 #include "pyaConvert.h"
 #include "dbPolygon.h"
 ```
@@ -152,7 +152,7 @@ The first header supplies the algorithms to access the PyObject's internal objec
 
 The following code is the translation code to turn polygons into arrays:
 
-```
+```C++
   //  Report an error if the input isn't a db::DSimplePolygon
   if (! pya::test_type<const db::DSimplePolygon &> (p)) {
     PyErr_SetString (BridgeError, "Expected a db::DSimplePolygon type");
@@ -186,7 +186,7 @@ The remaining piece is about iterating over the points in the usual C++ fashion 
 
 ### Translation code array to polygon
 
-```
+```C++
   //  Iterate over the array elements
   pya::PythonRef iterator (PyObject_GetIter (a));
   if (! iterator) {
