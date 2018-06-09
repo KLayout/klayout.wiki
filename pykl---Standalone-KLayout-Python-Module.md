@@ -48,4 +48,4 @@ w = None
 
 [pykl - Technical](https://github.com/klayoutmatthias/klayout/wiki/pykl---Technical)
 
-[pykl - Prototype](https://github.com/klayoutmatthias/klayout/wiki/Prototype]
+[Prototype](https://github.com/klayoutmatthias/klayout/wiki/Prototype)
