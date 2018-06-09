@@ -21,6 +21,7 @@ The Qt binding is based on the GSI framework and supplies class descriptors for 
 * **Interoperability**: To allow interfacing KLayout's objects with other Python extensions, implementation of functionality on C/C++ level is required. For example, the transfer of Polygon data into a different object is far more efficient if specialized C code supplies. For these "bridge" applications, methods that translate a Python object to a KLayout object and vice versa are required.
 * **PyQt interoperability**: As KLayout supplies it's own Qt binding, interoperability between PyQt and KLayout's is not given per se.
 * **API fitness**: specifically the UI classes are not designed as standalone components currently. Some API enhancements are required.
+* **Qt binding fitness**: the Qt binding library was designed for providing UI design abilities to KLayout extensions. Exporting the UI components means a use case shift for the Qt bindings: instead of providing "bridge" code, the Qt binding will become the basis for UI code integrating KLayout's UI components. This puts more emphasis on the usability of this API (documentation, automated Qt API extraction for rich version support etc.)
 
 ## Module structure
 
