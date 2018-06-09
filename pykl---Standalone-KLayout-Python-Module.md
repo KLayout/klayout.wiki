@@ -50,4 +50,4 @@ Here are some outline documents for this project:
 
 * [pykl - Technical](https://github.com/klayoutmatthias/klayout/wiki/pykl---Technical)
 * [pykl - Prototype](https://github.com/klayoutmatthias/klayout/wiki/Prototype)
-* [pykl - Bridget Code](https://github.com/klayoutmatthias/klayout/wiki/pykl---Bridging-code)
+* [pykl - Bridge Code](https://github.com/klayoutmatthias/klayout/wiki/pykl---Bridging-code)
