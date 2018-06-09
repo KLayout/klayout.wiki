@@ -182,7 +182,7 @@ The following code is the translation code to turn polygons into arrays:
 
 The `pya::test_type<T>` template provided by `pyaConvert.h` is used to verify that the requested object is of the desired type. 
 
-`pya::python2c<T>` provide by `pyaConvert.h` too is used to extract the raw C++ object behind the Python object.
+`pya::python2c<T>` provided by `pyaConvert.h` too is used to extract the raw C++ object behind the Python object.
 
 The remaining piece is about iterating over the points in the usual C++ fashion and producing the Python array with the x/y 2-element tuples.
 
