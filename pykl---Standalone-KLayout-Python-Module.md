@@ -6,7 +6,7 @@ The current approach is an integrated interpreter: KLayout comes with a built-in
 
 The reasoning for this approach was the initial use case: Python (and Ruby) scripts were intended to extend and customize KLayout's functionality. 
 
-Over time, many other applications emerged, many of them just using KLayout's algorithms without the user interface plus other libraries. The integrated interpreter approach means such applications need to run within KLayout. This limitation has received some criticism as it forces users into a certain infrastructure. In addition, the need to for integrating third-party components such as NumPy created a maintenance issue.
+Over time, many other applications emerged, many of them just using KLayout's algorithms - without the user interface - plus other, external libraries. The integrated interpreter approach means such applications need to run within KLayout. This limitation has received some criticism as it forces users into the KLayout infrastructure. In addition, the need for integrating third-party components such as NumPy created a maintenance issue.
 
 The solution to this problem is to supply a standalone Python module which can be used in third-party ecosystems such as PyCharm, Anaconda etc.
 
