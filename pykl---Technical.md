@@ -1,4 +1,3 @@
-# pykl - Technical
 
 ## C++ infrastructure
 
