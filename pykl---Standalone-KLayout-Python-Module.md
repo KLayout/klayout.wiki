@@ -16,7 +16,7 @@ A Python module that can be included into your project.
 
 First stage: supply modules for the core features:
 
-```
+```Python
 import pykl.db as db
 
 box = db.DBox(0, 0, 1000, 2000)
@@ -25,7 +25,7 @@ print str(box)
 
 Second stage: supply modules for the UI components and the necessary infrastructure (Qt binding etc.). Ideally interoperable with PyQt.
 
-```
+```Python
 from pykl.QtCore import *
 from pykl.QtGui import *
 from pykl.QtWidgets import *
