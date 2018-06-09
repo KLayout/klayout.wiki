@@ -35,6 +35,8 @@ some_polygon = some_polygon.round_corners(10.0, 10.0, 200)
 a = bs.p2a(some_polygon)
 ```
 
+Not surprisingly, this code is much faster (about 120ns in my case for the single call to `bs.p2a`).
+
 The code for the sample bridge is provided in the source tree [bridge_sample.cc](https://github.com/klayoutmatthias/klayout/blob/pymod/src/pymod/bridge_sample/bridge_sample.cc).
 
 The bridge module skeleton is the one every Python module uses. To simplify the handling of Python object references, the 'pya::PythonRef' smart pointers are used:
