@@ -1,6 +1,6 @@
 # Scope
 
-The scope of this sub-project is to supply a standalone Python Module for the KLayout classes.
+The scope of this sub-project is to supply a standalone Python Module for the KLayout classes. 
 
 The current approach is an integrated interpreter: KLayout comes with a built-in Python interpreter. KLayout's classes in the "pya" module space are injected into that interpreter when starting the application. Python scripts *must* run in that environment when they want to use this extension.
 
@@ -9,6 +9,8 @@ The reasoning for this approach was the initial use case: Python (and Ruby) scri
 Over time, many other applications emerged, many of them just using KLayout's algorithms - without the user interface - plus other, external libraries. The integrated interpreter approach means such applications need to run within KLayout. This limitation has received some criticism as it forces users into the KLayout infrastructure. In addition, the need for integrating third-party components such as NumPy created a maintenance issue.
 
 The solution to this problem is to supply a standalone Python module which can be used in third-party ecosystems such as PyCharm, Anaconda etc.
+
+A [prototype](https://github.com/klayoutmatthias/klayout/wiki/Prototype) is available in a separate branch already.
 
 # Vision
 
@@ -46,8 +48,7 @@ w = None
 
 # Project
 
-Here are some outline documents for this project:
+Here are some technical documents for this project:
 
 * [pykl - Technical](https://github.com/klayoutmatthias/klayout/wiki/pykl---Technical)
-* [pykl - Prototype](https://github.com/klayoutmatthias/klayout/wiki/Prototype)
 * [pykl - Bridge Code](https://github.com/klayoutmatthias/klayout/wiki/pykl---Bridging-code)
