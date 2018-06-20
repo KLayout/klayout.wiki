@@ -90,7 +90,7 @@ Future:
 * Automated generation and on-demand extraction of the Qt API for rich Qt version support of the Qt binding API
 * Documentation extraction of the Qt binding API
 
-## Open questions
+
 
 
 
