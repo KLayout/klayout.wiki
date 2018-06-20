@@ -50,5 +50,5 @@ w = None
 
 Here are some technical documents for this project:
 
-* [klayout - Technical](https://github.com/klayoutmatthias/klayout/wiki/pykl---Technical)
+* [klayout - Technical](https://github.com/klayoutmatthias/klayout/wiki/klayout-Python-Module-Bridging-Code)
 * [klayout - Bridge Code](https://github.com/klayoutmatthias/klayout/wiki/pykl---Bridging-code)
