@@ -33,6 +33,7 @@ export PYTHONPATH=<your-installation-path>/pymod
 python
 >>> import klayout.db as db
 >>> print(str(db.DBox(0, 0, 100, 200))
+(0,0;100,200)
 ```
 
 ## Using the module
