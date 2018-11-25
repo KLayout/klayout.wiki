@@ -1,4 +1,4 @@
-The code branch related to the following project is: https://github.com/klayoutmatthias/klayout/tree/dvb
+The Deep Verification Base development happens in the "dvb" branch: https://github.com/klayoutmatthias/klayout/tree/dvb
 
 # The problem
 
