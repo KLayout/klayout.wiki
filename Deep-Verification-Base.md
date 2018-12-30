@@ -1,6 +1,6 @@
 The Deep Verification Base development happens in the "dvb" branch: https://github.com/klayoutmatthias/klayout/tree/dvb
 
-See more about the progress here: 
+See more about the progress here: [DVB Log](DVB-Log)
 
 # The problem
 
