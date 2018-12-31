@@ -1,6 +1,7 @@
 The Deep Verification Base development happens in the "dvb" branch: https://github.com/klayoutmatthias/klayout/tree/dvb
 
-See more about the progress here: [[DVB Log|DVB-Log]]
+Updates:
+* [[2018-12-31 First functional implementation of a netlist extractor|2018-12-31]]
 
 # The problem
 
