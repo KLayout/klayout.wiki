@@ -4,6 +4,7 @@ Updates:
 * [[2018-12-31 First functional implementation of a netlist extractor|2018-12-31]]
 * [[2019-01-07 Stable implemenation + performance improvements, additional functionality|2019-01-07]]
 * [[2019-01-19 Persistence and some reworks|2019-01-19]]
+* [[2019-02-01 SPICE writer and more improvements|2019-02-01]]
 
 # The problem
 
