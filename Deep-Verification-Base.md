@@ -5,6 +5,7 @@ Updates:
 * [[2019-01-07 Stable implemenation + performance improvements, additional functionality|2019-01-07]]
 * [[2019-01-19 Persistence and some reworks|2019-01-19]]
 * [[2019-02-01 SPICE writer and more improvements|2019-02-01]]
+* [[2019-02-03 Implicit connection of nets with same label|2019-02-03]]
 
 # The problem
 
