@@ -8,6 +8,7 @@ Updates:
 * [[2019-02-03 Implicit connection of nets with same label|2019-02-03]]
 * [[2019-02-05 Hierarchical merge and performance on a real testcase|2019-02-05]]
 * [[2019-02-17 Hierarchical DRC operations|2019-02-17]]
+* [[2019-03-02 More hierarchical operations and antenna check|2019-03-01]]
 
 # The problem
 
