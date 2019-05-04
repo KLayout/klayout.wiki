@@ -11,6 +11,7 @@ Updates:
 * [[2019-03-02 More hierarchical operations and antenna check|2019-03-01]]
 * [[2019-03-09 Better integration of netlisting into DRC script|2019-03-09]]
 * [[2019-04-14 Netlist compare|2019-04-14]]
+* [[2019-05-05 Netlist browser|2019-05-05]]
 
 # The problem
 
