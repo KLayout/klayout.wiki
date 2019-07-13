@@ -12,6 +12,7 @@ Updates:
 * [[2019-03-09 Better integration of netlisting into DRC script|2019-03-09]]
 * [[2019-04-14 Netlist compare|2019-04-14]]
 * [[2019-05-05 Netlist browser|2019-05-05]]
+* [[2019-07-13 Close to release|2019-07-13]]
 
 # The problem
 
